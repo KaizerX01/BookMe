@@ -1,0 +1,25 @@
+spring:
+  application:
+    name: "BookMe"
+    datasource:
+        url: "jdbc:postgresql://localhost:5432/bookme"
+        username: "postgres"
+        password: "password"
+        driver-class-name: "org.postgresql.Driver"
+    jpa:
+        hibernate:
+            ddl-auto: update
+        show-sql: true
+        properties:
+            hibernate:
+                format_sql: true
+                dialect: org.hibernate.dialect.PostgreSQLDialect
+
+
+server:
+    port: 8080
+
+
+jwt:
+  secret: "Hp79SGLN9jtadj4DrVJg05F9oJ2IBie3xqeuRlgJEge"\
+  expiration: 3600000;
