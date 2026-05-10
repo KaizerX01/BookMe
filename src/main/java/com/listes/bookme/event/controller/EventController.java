@@ -43,6 +43,7 @@ public class EventController {
         return ResponseEntity.ok().body("Event updated successfully");
     }
 
+    //deleting
     @DeleteMapping("/{id}")
     public ResponseEntity<?> deleteEvent(@PathVariable int id){
         eventService.delete(((long) id));
